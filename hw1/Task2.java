@@ -1,5 +1,5 @@
 package hw1;
-public class task2{
+public class Task2{
 public static void main(String[] data){
 
 double price=149.99;
