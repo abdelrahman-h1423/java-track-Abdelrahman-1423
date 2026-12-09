@@ -1,6 +1,6 @@
 package hw1;
 //Abdelrahman Hatem-- 9/12/2026
-public class task1 {
+public class Task1 {
 
 	public static void main(String[] args){
 String name="Abdelrahman"; //it holds my name
